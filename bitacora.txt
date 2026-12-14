@@ -268,3 +268,14 @@ En vez de forzarlo con !important, juntamos los selectores para sumarles peso.
 - Se crearon las 3 clases propias complementarias (.portada-hero, .titulo-seccion y .pie-marca) y se integraron Bootstrap Icons con aria-hidden="true" y aria-label en navbar, beneficios, contacto y WhatsApp.
 - Se verificaron los tres anchos (360px, 768px, 1280px), navegacion por teclado y capturas antes/despues en img/capturas/.
 - URL publicada: https://ap-lawrence.github.io/rueda-libre/
+
+--- Rueda Libre JS v0.1: Cotizador en consola:
+
+- Se creó el archivo js/main.js y se enlazó con el atributo defer en el <head> de index.html, paginas/tarifas.html y paginas/reservas.html.
+- Se declararon las 9 tarifas reales de alquiler (Urbana, Montaña y Eléctrica en planes de 1 hora, medio día y día completo) como constantes en camelCase sin usar var.
+- Se imprimió el mensaje de carga, la tabla de tarifas mediante console.table() y la cotización de ejemplo (2 bicicletas eléctricas por medio día = $140.000) usando un template literal.
+
+- Se abrieron las tres páginas del sitio con Live Server.
+- En DevTools > Network se verificó que js/main.js responde con código 200 sin errores 404 en Inicio, Tarifas y Reservas.
+- En DevTools > Console se confirmó la tabla con las 9 tarifas y el total exacto de $140.000.
+- Evidencia visual guardada en: img/capturas/js-v01-consola.png
